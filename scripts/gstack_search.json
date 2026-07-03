@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://github.com/garrytan/gstack",
+    "name": "GitHub - garrytan/gstack: Use Garry Tan's exact Claude Code setup",
+    "snippet": "Step 1: Install on your machine Open Claude Code and paste this. Claude does the rest. Install gstack: run git clone --single-branch --depth. Claude Code ...",
+    "host_name": "github.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.augmentcode.com/learn/garry-tan-open-sources-gstack-claude-code",
+    "name": "Garry Tan open-sources gstack for Claude Code: what developers",
+    "snippet": "Garry Tan open-sourced his personal Claude Code configuration as gstack, and it crossed 108K GitHub stars and 16.1K forks within weeks.",
+    "host_name": "www.augmentcode.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.mindstudio.ai/blog/what-is-gstack-gary-tan-claude-code-framework",
+    "name": "What Is GStack? Gary Tan's Open-Source Startup Framework for",
+    "snippet": "GStack is a GitHub repository containing a structured collection of files that configure how Claude Code thinks and acts throughout a project.",
+    "host_name": "www.mindstudio.ai",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/machinelearningnews/comments/1rteeig/garry_tan_releases_gstack_an_opensource_claude",
+    "name": "Garry Tan Releases gstack: An Open-Source Claude Code System",
+    "snippet": "Garry Tan's gstack is an open-source repository that adds 8 opinionated workflow skills to Claude Code for product planning, engineering review ...",
+    "host_name": "www.reddit.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/predict/gstack-the-open-source-workflow-that-turns-claude-code-into-a-full-engineering-team-b05dc8a35840",
+    "name": "GStack Review: YC CEO's 108K-Star Claude Code Github Setup",
+    "snippet": "Garry Tan's Gstack hits 108K GitHub stars. Here's what the 23-skill Claude Code workflow does, what's verified, and what every developer can ...",
+    "host_name": "medium.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.sitepoint.com/gstack-garry-tan-claude-code",
+    "name": "How Garry Tan Uses GStack to Turn Claude Code Into a Dev Team",
+    "snippet": "The gstack repository is available on GitHub under Garry Tan's account. Verify the current repository URL at Garry Tan's GitHub profile before ...",
+    "host_name": "www.sitepoint.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ARoSHjX2oOw",
+    "name": "Gstack Full Tutorial: Ship Features 10x Faster With This AI Framework",
+    "snippet": "... Gstack framework, a framework specifically built for Claude Code. Today, we're showcasing the framework, how developer productivity can be ...",
+    "host_name": "www.youtube.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.instagram.com/reel/DXhFlwsDLzH",
+    "name": "GStack Claude Code setup gives you an instant AI  - Instagram",
+    "snippet": "GStack Claude Code setup gives you an instant AI coding workflow. Open Garry Tan's open-source GitHub starter, run it in Claude Code, ...",
+    "host_name": "www.instagram.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://pub.towardsai.net/gstack-garry-tans-claude-code-setup-ee9afa230d2d",
+    "name": "gstack: Garry Tan's Claude Code Setup | by AI Unfiltered - Towards AI",
+    "snippet": "The exact tools, configurations, and workflow the Y Combinator CEO uses to code with AI at full speed and how to copy it step by step.",
+    "host_name": "pub.towardsai.net",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://skillsllm.com/skill/gstack",
+    "name": "gstack - AI Agents on GitHub (112.3k  ) | SkillsLLM",
+    "snippet": "Step 1: Install on your machine. Open Claude Code and paste this. Claude does the rest. Install gstack: run git clone --single-branch --depth 1 ...",
+    "host_name": "skillsllm.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

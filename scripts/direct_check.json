@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://www.listguard.com",
+    "name": "Clean Your Email List & Stop Bots",
+    "snippet": "ListDefender: Improve email deliverability for your small business. Verify, clean, and protect your list. Try it risk-free.",
+    "host_name": "www.listguard.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "http://www.shieldlist.com",
+    "name": "Arduino Shield List",
+    "snippet": "It lists as many Arduino shields as I can find along with their pin usage, making it easy for you to determine if particular shields are compatible. This system ...",
+    "host_name": "www.shieldlist.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "http://shieldlist.com/freetronics",
+    "name": "Freetronics - Arduino Shield List",
+    "snippet": "16x2 LCD & Keypad Shield · 16x2 LCD Shield · 433MHz Receiver Shield · 8-Channel Relay Driver Shield · Dual Channel H-Bridge Motor Driver Shield · Ethernet ...",
+    "host_name": "shieldlist.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "http://shieldlist.com/asynclabs",
+    "name": "AsyncLabs - Arduino Shield List",
+    "snippet": "Arduino Shield List ... Pin usage details for 317 shields from 125 makers, and counting! Search: > Home > AsyncLabs ...",
+    "host_name": "shieldlist.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "http://shieldlist.com/jeelabs",
+    "name": "Jee Labs - Arduino Shield List",
+    "snippet": "Arduino Shield List ... Pin usage details for 317 shields from 125 makers, and counting! Search: > Home > Jee Labs ...",
+    "host_name": "shieldlist.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  }
+]

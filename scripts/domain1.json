@@ -1,0 +1,29 @@
+[
+  {
+    "url": "http://shieldlist.org",
+    "name": "Arduino Shield List",
+    "snippet": "Excamera Labs (1) · Faz Jaxton (1) · FlamingoEDA (1) · Freetronics (12) · Futura Elettronica (2) · Galileo 7 (4) · GeekOnFire (1) · GfxHax (1) ...",
+    "host_name": "shieldlist.org",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.box.com/en/box-shield/shield-lists/creating-a-shield-list",
+    "name": "Creating a Shield List - Box Docs",
+    "snippet": "Go to Admin Console > Shield. · Click the Lists tab. · Click Create Shield List, and the select the type of list, from: Host IP Addresses · Enter a ...",
+    "host_name": "docs.box.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.privacyshield.gov/article?id=Domain-Names",
+    "name": "2. Domain Names | Privacy Shield",
+    "snippet": "This article provides information on choosing domain names, URLs, country-level domain codes, and more.",
+    "host_name": "www.privacyshield.gov",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  }
+]

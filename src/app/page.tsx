@@ -498,7 +498,7 @@ export default function Home() {
               />
               <FeatureCard
                 icon={FileText}
-                title="AI Appeal Generator"
+                title="Smart Appeal Generator"
                 description="If a listing gets flagged, ShieldList generates a personalized appeal letter based on the specific violation reason, your product type, and successful appeal patterns from similar cases."
               />
               <FeatureCard
@@ -587,7 +587,7 @@ export default function Home() {
                   "3 shops connected",
                   "Unlimited listing scans",
                   "Real-time policy alerts",
-                  "AI appeal letter generator",
+                  "Smart appeal letter generator",
                   "Priority support",
                   "Export reports (PDF)",
                 ]}

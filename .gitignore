@@ -50,5 +50,21 @@ test
 prompt
 
 server.log
+
 # Skills directory
 /skills/
+
+# Database
+db/*.db
+db/*.db-journal
+
+# Research / temp files
+scripts/*.json
+tool-results/
+download/
+
+# Caddy
+Caddyfile
+
+# Worklog (internal)
+worklog.md
